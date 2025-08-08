@@ -7,8 +7,6 @@
 ---
 
 # 👋 What I Do:
-
-<div align="center">
   
 🤠 Hi, I'm trql, a recent graduate from the University of Luxembourg, and an independent developer & researcher blending algorithmic thinking, machine learning, and real-world systems.
 
@@ -26,8 +24,6 @@
 🌠 “Build systems that make sense. Then make them better.”
 
 ✍️ Reach out if you want to create something that lasts! → tidarell.pro@gmail.com
-
-</div>
 
 ---
 
