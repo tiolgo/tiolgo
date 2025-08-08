@@ -14,3 +14,5 @@
 🌠 “Build systems that make sense. Then make them better.”
 
 ✍️ Reach out if you want to create something that lasts! -> tidarell.pro@gmail.com
+
+[![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=trql)](https://github.com/anuraghazra/github-readme-stats)
