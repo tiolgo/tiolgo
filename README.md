@@ -1,4 +1,4 @@
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=F7D100&center=true&multiline=true&width=435&lines=Hi%2C+i'm+TRQL+%F0%9F%98%83;I+code+trading+algorithms+%F0%9F%98%84)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=F7C66C&center=true&width=435&lines=Hi%2C+i'm+TRQL+%F0%9F%98%83;I+code+trading+algorithms+%F0%9F%98%84)](https://git.io/typing-svg)
 
 
 🐙 Hi, I'm TRQL, a recent graduate from the University of Luxembourg, and an independent developer & researcher blending algorithmic thinking, machine learning, and real-world systems.
