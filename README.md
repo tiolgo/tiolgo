@@ -1,3 +1,5 @@
+
+
 🐙 Hi, I'm TRQL, a recent graduate from the University of Luxembourg, and an independent developer & researcher blending algorithmic thinking, machine learning, and real-world systems.
 
 ⚡ I build end-to-end solutions:
@@ -15,4 +17,4 @@
 
 ✍️ Reach out if you want to create something that lasts! -> tidarell.pro@gmail.com
 
-[![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=trql)](https://github.com/anuraghazra/github-readme-stats)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=F78700&width=435&lines=Hi%2C+im+TRQL.;I+code+trading+algorithms!)](https://git.io/typing-svg)
