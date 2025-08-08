@@ -1,6 +1,6 @@
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=F7C66C&center=true&width=435&lines=Hi%2C+i'm+TRQL+%F0%9F%98%83;I+code+trading+algorithms+%F0%9F%98%84)](https://git.io/typing-svg)
 
-<img src="https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExcDN3aHg0M3E4c2V6MWs5dDIxcmdzc240cGJqZWcyc2xwb3hmNHJzMyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/SHjOSDkKZ18qOHA5B5/giphy.gif" width="600"/>
+<img src="https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExMzR1ZjBieTFyOTJmaWR5ODV2d3UwbW5hbW9tYnU2MW92MzN2NDY0aCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/t0005w3YYbuIU/giphy.gif" width="600"/>
 
 # 👋 What I Do:
 
