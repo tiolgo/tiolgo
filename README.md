@@ -3,6 +3,12 @@
 </div>
 
 
+
+
+
+
+
+
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=F7C66C&center=true&width=435&lines=Hi%2C+i'm+TRQL+%F0%9F%98%83;I+code+trading+algorithms+%F0%9F%98%84)](https://git.io/typing-svg)
 
 
