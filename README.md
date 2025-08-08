@@ -13,4 +13,4 @@
 
 🤌 “Build systems that make sense. Then make them better.”
 
-✍️ Reach out if you want to create something that lasts.
+✍️ Reach out if you want to create something that lasts -> [tidarell.pro@gmail.com].
