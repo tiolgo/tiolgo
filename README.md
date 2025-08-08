@@ -6,7 +6,7 @@
 
 ---
 
-# 👋 What I Do:
+# 👋 What I Do
   
 🤠 Hi, I'm trql, a recent graduate from the University of Luxembourg, and an independent developer & researcher blending algorithmic thinking, machine learning, and real-world systems.
 
@@ -33,7 +33,7 @@
 
 ---
 
-# 😙 Tech Stack:
+# 😙 Tech Stack
 
 <div align="center">
 
@@ -56,7 +56,7 @@
 
 ---
 
-# 👱‍♂️ Dev Quote:
+# 👱‍♂️ Dev Quote
 
 <div align="center">
   <img src="https://quotes-github-readme.vercel.app/api?type=vetical&theme=light" alt="Dev Quote"/>
