@@ -10,7 +10,7 @@
 
 <div align="center">
   
-🐙 Hi, I'm TRQL, a recent graduate from the University of Luxembourg, and an independent developer & researcher blending algorithmic thinking, machine learning, and real-world systems.
+🤠 Hi, I'm trql, a recent graduate from the University of Luxembourg, and an independent developer & researcher blending algorithmic thinking, machine learning, and real-world systems.
 
 ⚡ I build end-to-end solutions:  
 • Trading algorithms (backtest, data augmentation, strategy tuning)  
