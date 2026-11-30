@@ -1,63 +1,45 @@
-<div align="center">
-  <img src="https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExMzR1ZjBieTFyOTJmaWR5ODV2d3UwbW5hbW9tYnU2MW92MzN2NDY0aCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/t0005w3YYbuIU/giphy.gif" width="600"/>
-</div>
+# Tidiane Ciavarella
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=F7F7F7&center=true&width=435&lines=Hi%2C+i'm+tiolgo;I+like+trading+and+machine+learning)](https://git.io/typing-svg)
+Developer and machine learning researcher. I build complete systems alone, from the first research question to a product that works.
 
----
+## Selected projects
 
-# 👋 What I Do
-  
-🤠 Hi, I'm tiolgo, a recent graduate from the University of Luxembourg, and an independent developer & researcher blending algorithmic thinking, machine learning, and real-world systems.
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/tiolgo/EA_pytorch"><img src="https://github.com/tiolgo/EA_pytorch/raw/main/docs/images/adversarial.png" alt="An adversarial dog image next to the same image with the modified pixels exaggerated"></a>
+      <h3><a href="https://github.com/tiolgo/EA_pytorch">Adversarial images (thesis)</a></h3>
+      Four ways to make ResNet-50 predict a chosen class while the image looks unchanged: three evolutionary algorithms and a deterministic pixel-selection method. Thesis at the University of Luxembourg, 2025.<br>
+      <sub>Python · PyTorch · HPC cluster</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/tiolgo/CS-TRADING"><img src="https://github.com/tiolgo/CS-TRADING/raw/main/docs/screenshots/hero.jpg" alt="CSChart landing page with 3D weapon models"></a>
+      <h3><a href="https://github.com/tiolgo/CS-TRADING">CSChart</a></h3>
+      A SaaS that charts the CS2 skin market like a stock market: candlesticks, indicators, indices, price alerts, Steam sign-in and Stripe subscriptions. Built alone in 10 days.<br>
+      <sub>TypeScript · Next.js · Supabase · Three.js · Stripe</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/tiolgo/agence-hoffmann">Agence Hoffmann</a></h3>
+      Email automation for a real-estate agency (fictional client). A local LLM only extracts a JSON from each email. The code makes every decision, and validated templates write the reply in four languages. Every reply is a draft that an agent checks. 52 tests, CI.<br>
+      <sub>Python · PostgreSQL · Ollama · Microsoft Graph</sub>
+    </td>
+    <td width="50%" valign="top">
+      <h3>Private work</h3>
+      Most of my code is in private repositories:
+      <ul>
+        <li>algorithmic trading research, with my own backtester, walk-forward validation, Monte Carlo tests and a Rust core;</li>
+        <li>LLM email assistants and websites for small businesses.</li>
+      </ul>
+    </td>
+  </tr>
+</table>
 
-⚡ I build end-to-end solutions:  
-• Trading algorithms (backtest, data augmentation, strategy tuning)  
-• Research-oriented ML tools (PyTorch, adversarial examples, evolutionary algorithms)  
-• Backend automation & REST APIs (Node.js, Python, Express, MongoDB)  
+## Stack
 
-🧩 I work mostly with NumPy, PyTorch, Pine Script, and raw logic, always grounded in what works, not what's hyped.
+Python · PyTorch · NumPy · TypeScript · Next.js · PostgreSQL · Rust · Ollama
 
-🛠️ I like to understand things deeply. From low-level VHDL circuits to high-level ML pipelines, I aim for mastery over shortcuts.
+## Contact
 
-🌿 Looking for meaningful collaborations, freelance opportunities, or just curious minds.
-
-🌠 “Build systems that make sense. Then make them better.”
-
-✍️ Reach out if you want to create something that lasts! → tidarell.pro@gmail.com
-
----
-
-<div align="center">
-  <img src="https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExY2hzN2hkMWdnaGd5Nm0zZXhpY212NTZvd3FjN3lyMHphMWR3aXhsbCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/hVm2JYyoGy7MGqX4H8/giphy.gif" width="600"/>
-</div>
-
----
-
-# 😙 Tech Stack
-
-<div align="center">
-
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![Rust](https://img.shields.io/badge/rust-%23000000.svg?style=for-the-badge&logo=rust&logoColor=white)
-![Plotly](https://img.shields.io/badge/Plotly-%233F4F75.svg?style=for-the-badge&logo=plotly&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black)
-![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white)
-![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white)
-
-</div>
-
----
-
-<div align="center">
-  <img src="https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExMjJvMGdic3RrNzV0NWVlM3I0bnk3azM4d2Z5ZGcxMWt3NmtqcHd1dCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/lQCorYQZ22oQYzFNan/giphy.gif" width="600"/>
-</div>
-
----
-
-# 👱‍♂️ Dev Quote
-
-<div align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=vetical&theme=light" alt="Dev Quote"/>
-</div>
+tidarell.pro@gmail.com
